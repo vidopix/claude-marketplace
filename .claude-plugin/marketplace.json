@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-marketplace.json",
+  "name": "vidopix-marketplace",
+  "description": "Official Claude Code integrations for Vidopix.",
+  "version": "1.0.0",
+  "owner": {
+    "name": "Vidopix",
+    "url": "https://vidopix.com"
+  },
+  "plugins": [
+    {
+      "name": "vidopix-mcp",
+      "displayName": "Vidopix MCP",
+      "description": "Connect Claude Code to Vidopix projects, insights, knowledge bases, and surveys.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Vidopix",
+        "url": "https://vidopix.com"
+      },
+      "homepage": "https://vidopix.com",
+      "repository": "https://github.com/vidopix/claude-marketplace",
+      "keywords": ["vidopix", "mcp", "insights", "surveys"],
+      "source": "./plugins/vidopix-mcp"
+    }
+  ]
+}

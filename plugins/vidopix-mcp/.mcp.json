@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "vidopix": {
+      "type": "http",
+      "url": "https://api.vidopix.com/mcp"
+    }
+  }
+}
